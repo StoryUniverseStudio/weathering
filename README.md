@@ -38,6 +38,8 @@ It writes `grime`.
 
 None are included. The pictures use [wood-oak](https://github.com/StoryUniverseStudio/wood-oak) and [forged-iron](https://github.com/StoryUniverseStudio/forged-iron), which credit the original textures.
 
+Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
+
 ## Made with AI assistance
 
 This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
@@ -48,6 +50,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.2:** adds asset.json, which lists the version and what this needs
 - **1.0.1:** added notes for AI agents
 - **1.0.0:** first version
 
