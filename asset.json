@@ -1,13 +1,21 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
   "schema": 1,
   "name": "weathering",
   "title": "Weathering",
   "description": "Two live Blender effects that add grime where parts touch.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "effect",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/weathering",
+  "tags": [
+    "dirt",
+    "geometry-nodes",
+    "grime",
+    "rust",
+    "weathered"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
   "blender": {
     "tested": "5.3"
   }
