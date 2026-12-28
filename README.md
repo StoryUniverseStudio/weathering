@@ -46,6 +46,11 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 - **What a person did:** directed the work, set the quality target and reviewed the results.
 - **What isn't from this process:** the texture images, which are ambientCG's work, as credited above.
 
+## Versions
+
+- **1.0.1:** added notes for AI agents
+- **1.0.0:** first version
+
 ## Licence
 
 [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can copy, change and use this for anything, including commercial work, without asking or giving credit. The full text is in [LICENSE](LICENSE).
