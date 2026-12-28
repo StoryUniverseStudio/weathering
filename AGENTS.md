@@ -30,6 +30,7 @@ for name, value in {"Ironwork": iron, "Up from": board, "Seed": 3.0}.items():
 
 ## What to rely on
 
+- **Edge dirt is for boards.** It finds the long edges from the object's size along its own Y axis, so set it to 0 on handles and other shapes.
 - **Contact grime** writes `grime`, `stain` and `rustrun`. **Nail rust** writes `grime`. All are point attributes from 0 to 1, and a material has to read them.
 - **Put it last,** or at least after anything that changes the shape, because it writes to points.
 - **It needs a finely divided surface.** On a mesh with few points, the dirt turns into large blotchy triangles, so turn it off there.

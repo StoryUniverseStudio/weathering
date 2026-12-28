@@ -4,7 +4,7 @@
   "name": "weathering",
   "title": "Weathering",
   "description": "Two live Blender effects that add grime where parts touch.",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "type": "effect",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/weathering",

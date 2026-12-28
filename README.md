@@ -16,6 +16,7 @@ Both are Geometry Nodes groups in `Weathering.blend`. Add a Geometry Nodes modif
 | Up from | An object whose Z axis is "up", so stains run down from the parts |
 | Grime reach, Stain length | How far the dirt spreads, in metres |
 | Seed | Use a different number for each object |
+| Edge dirt | Dirt along the two long edges, for boards. Set it to 0 on anything that isn't a board, or a bent shape can get dirty all over |
 
 It writes three point attributes, from 0 to 1: `grime`, `stain` and `rustrun`.
 
@@ -50,6 +51,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** adds the Edge dirt setting. At its default of 1, nothing changes
 - **1.0.2:** adds asset.json, which lists the version and what this needs
 - **1.0.1:** added notes for AI agents
 - **1.0.0:** first version
