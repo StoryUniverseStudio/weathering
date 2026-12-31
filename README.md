@@ -51,6 +51,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.2:** `asset.json` now lists every material and its settings. The materials are the same
 - **1.1.1:** adds tags and a thumbnail to asset.json. The Blender files are the same
 - **1.1.0:** adds the Edge dirt setting. At its default of 1, nothing changes
 - **1.0.2:** adds asset.json, which lists the version and what this needs

@@ -2,6 +2,8 @@
 
 Two geometry nodes groups that mark where dirt gathers. They hold no model and no material. `README.md` explains the settings to people. This file covers what you need to use or change them.
 
+**Read the [shared guide](https://github.com/StoryUniverseStudio/asset-format/blob/main/AGENT_GUIDE.md) first.** It covers getting, linking, changing and releasing any of our assets. This file covers only what is special about this one.
+
 ## Files
 
 `Weathering.blend` holds the node groups `Contact grime` and `Nail rust`. There is no build script, so the `.blend` is the master.
@@ -39,12 +41,3 @@ for name, value in {"Ironwork": iron, "Up from": board, "Seed": 3.0}.items():
 ## Change it
 
 Edit the node groups in `Weathering.blend`, then render them on wood-oak and forged-iron to check. Keep the group, setting and attribute names the same, because materials and other scenes depend on them.
-
-## Rules for changes
-
-- Keep everything CC0. Only add textures or models that are CC0 themselves, and link each one in the readme.
-- Say in the readme that AI was used, and name the model.
-- Don't put personal details, private project names or folder paths in any file. Blender writes your folder path into every `.blend` it saves, so search the uncompressed file for it before committing.
-- Keep each file under 100 MB, which is GitHub's limit.
-- Add a line to **Versions** in the readme, change `version` in `asset.json`, and tag the release to match.
-- Keep the rest of `asset.json` true. After a rebuild, set each dependency to the version you built with. If you add or remove a texture, change `sources`.

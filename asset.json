@@ -1,22 +1,45 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "weathering",
   "title": "Weathering",
   "description": "Two live Blender effects that add grime where parts touch.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "type": "effect",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/weathering",
-  "tags": [
-    "dirt",
-    "geometry-nodes",
-    "grime",
-    "rust",
-    "weathered"
-  ],
+  "tags": ["dirt", "geometry-nodes", "grime", "rust", "weathered"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Contact grime",
+        "kind": "node_group",
+        "file": "Weathering.blend",
+        "settings": [
+          {"name": "Ironwork", "type": "other"},
+          {"name": "Up from", "type": "object"},
+          {"name": "Grime reach", "type": "number", "default": 0.0036},
+          {"name": "Stain length", "type": "number", "default": 0.034},
+          {"name": "Seed", "type": "number", "default": 0.0},
+          {
+            "name": "Edge dirt",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Dirt along the two long edges, for boards. Set it to 0 on anything else"
+          }
+        ]
+      },
+      {
+        "name": "Nail rust",
+        "kind": "node_group",
+        "file": "Weathering.blend",
+        "settings": [{"name": "Nails", "type": "other"}, {"name": "Reach", "type": "number", "default": 0.0016}]
+      }
+    ]
   }
 }
